@@ -1,0 +1,6 @@
+.env.development
+logs/*
+!logs/.gitkeep
+node_modules/
+assets/*
+!assets/.gitkeep
